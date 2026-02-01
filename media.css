@@ -1,0 +1,15 @@
+@media (max-width: 768px) {
+    #mainContainer {
+        flex-direction: column;
+    }
+
+    .sidebar, .homeContainer {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .home {
+        width: 90%;
+    }
+}
